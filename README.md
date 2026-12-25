@@ -31,7 +31,7 @@ sudo pacman -S redshift
 ```bash
 # Make a personal bin folder where you can store custom scripts
 mkdir -p ~/.local/bin
-wget https://raw.githubusercontent.com/leodecarlo/Linux-in-RedShift/main/toggle-redshift.sh -O ~/.local/bin/toggle-redshift.sh
+wget https://raw.githubusercontent.com/Apps-and-Tweaks/Linux-in-RedShift/main/toggle-redshift.sh -O ~/.local/bin/toggle-redshift.sh
 ```
 
 ### 3. Make it executable
